@@ -10,7 +10,7 @@ export default function App() {
     <LoginContextProvider>
       <Router
         {...(process.env.NODE_ENV === "production" && {
-          basename: "/soundbound",
+          basename: "/",
         })}
       >
         <MusicPlayerProvider>
