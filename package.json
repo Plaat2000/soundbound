@@ -65,5 +65,5 @@
     "typescript": "^3.7.2",
     "webpack": "5"
   },
-  "homepage": "https://collincchoy.github.io/soundbound"
+  "homepage": "/"
 }
